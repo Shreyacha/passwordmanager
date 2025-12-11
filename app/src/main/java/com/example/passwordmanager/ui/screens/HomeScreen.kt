@@ -20,7 +20,6 @@ import com.example.passwordmanager.viewmodel.PasswordViewModel
 import com.example.passwordmanager.viewmodel.UiPasswordItem
 import kotlinx.coroutines.launch
 
-
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun HomeScreen(
